@@ -121,6 +121,6 @@ Add location-based price analysis.
 👨‍💻 Author
 
 Paraselli Vaghdevi
-GitHub: [vaghdevi010107p](https://github.com/vaghdevi010107p)
+GitHub: [vaghdevi010107p-debug](https://github.com/vaghdevi010107p-debug)
 
 
